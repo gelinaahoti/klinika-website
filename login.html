@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Infinity Clinic | Login</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container header-content">
+        <a href="index.html" class="logo">Infinity<span>Clinic</span></a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation"
+        >
+          ☰
+        </button>
+
+        <nav id="navigation">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="doctors.html">Doctors</a>
+          <a href="login.html" class="active">Login</a>
+          <a href="register.html" class="nav-button">Register</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="form-page">
+      <div class="form-container">
+        <div class="form-heading">
+          <p class="subtitle">WELCOME BACK</p>
+          <h1>Login to Your Account</h1>
+          <p>Enter your details to access your account.</p>
+        </div>
+
+        <form id="loginForm">
+          <div class="form-group">
+            <label for="loginEmail">Email Address</label>
+            <input
+              type="email"
+              id="loginEmail"
+              name="email"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="loginPassword">Password</label>
+            <div class="password-field">
+              <input
+                type="password"
+                id="loginPassword"
+                name="password"
+                placeholder="Enter your password"
+                required
+                minlength="6"
+              />
+              <button
+                type="button"
+                class="show-password"
+                data-target="loginPassword"
+              >
+                Show
+              </button>
+            </div>
+          </div>
+
+          <div class="form-options">
+            <label class="checkbox-label">
+              <input type="checkbox" name="remember" />
+              Remember me
+            </label>
+          </div>
+
+          <button type="submit" class="btn form-button">Login</button>
+
+          <p class="form-message" id="loginMessage" aria-live="polite"></p>
+
+          <p class="form-bottom">
+            Don't have an account?
+            <a href="register.html">Register here</a>
+          </p>
+        </form>
+      </div>
+    </main>
+
+    <footer>
+      <div class="copyright">
+        <p>© 2026 Infinity Clinic. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
