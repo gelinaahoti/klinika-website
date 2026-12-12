@@ -1,0 +1,144 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+:root {
+  --primary: #0878c9;
+  --dark-blue: #07528c;
+  --light-blue: #eaf6ff;
+  --text: #263746;
+  --gray: #6b7b88;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+  background: var(--white);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+header {
+  background: var(--white);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-content {
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--dark-blue);
+}
+
+.logo span {
+  color: var(--primary);
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+nav a {
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--primary);
+}
+
+nav .nav-button {
+  background: var(--primary);
+  color: white;
+  padding: 10px 22px;
+  border-radius: 6px;
+}
+
+nav .nav-button:hover,
+nav .nav-button.active {
+  background: var(--dark-blue);
+  color: white;
+}
+
+.menu-toggle {
+  display: none;
+  border: none;
+  background: none;
+  color: var(--dark-blue);
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--primary);
+  color: white;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  border: 2px solid var(--primary);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: var(--dark-blue);
+  border-color: var(--dark-blue);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--primary);
+  margin-left: 10px;
+}
+
+.btn-outline:hover {
+  color: white;
+}
+
+.btn-white {
+  background: white;
+  border-color: white;
+  color: var(--primary);
+  margin-top: 15px;
+}
+
+.btn-white:hover {
+  background: var(--light-blue);
+  color: var(--dark-blue);
+  border-color: var(--light-blue);
+}
