@@ -544,3 +544,98 @@ footer {
   margin-top: 15px;
   font-size: 14px;
 }
+
+@media (max-width: 900px) {
+  .hero-content,
+  .about-content {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-image img {
+    height: 350px;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .header-content {
+    min-height: 70px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 20px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.08);
+  }
+
+  nav.show {
+    display: flex;
+  }
+
+  nav a {
+    padding: 5px;
+  }
+
+  .hero {
+    padding: 50px 0;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero-image img {
+    height: 280px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 55px 0;
+  }
+
+  .section-heading h2,
+  .welcome h2,
+  .about-content h2 {
+    font-size: 27px;
+  }
+
+  .page-banner h1 {
+    font-size: 30px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .form-container {
+    padding: 25px 20px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .btn-outline {
+    margin: 10px 0 0;
+  }
+}
