@@ -46,3 +46,38 @@ if (loginForm) {
     loginForm.reset();
   });
 }
+
+const registerForm = document.getElementById("registerForm");
+
+if (registerForm) {
+  registerForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const password = document.getElementById("registerPassword").value;
+    const confirmPassword = document.getElementById("confirmPassword").value;
+    const message = document.getElementById("registerMessage");
+
+    if (password.length < 6) {
+      message.textContent = "Password must contain at least 6 characters.";
+      message.style.color = "red";
+      return;
+    }
+
+    if (password !== confirmPassword) {
+      message.textContent = "Passwords do not match!";
+      message.style.color = "red";
+      return;
+    }
+
+    if (!document.getElementById("terms").checked) {
+      message.textContent = "Please accept the terms and conditions.";
+      message.style.color = "red";
+      return;
+    }
+
+    message.textContent = "Registration completed successfully!";
+    message.style.color = "green";
+
+    registerForm.reset();
+  });
+}
