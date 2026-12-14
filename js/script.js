@@ -23,3 +23,26 @@ passwordButtons.forEach(function (button) {
     }
   });
 });
+
+const loginForm = document.getElementById("loginForm");
+
+if (loginForm) {
+  loginForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const email = document.getElementById("loginEmail").value.trim();
+    const password = document.getElementById("loginPassword").value;
+    const message = document.getElementById("loginMessage");
+
+    if (email === "" || password === "") {
+      message.textContent = "Please fill in all fields.";
+      message.style.color = "red";
+      return;
+    }
+
+    message.textContent = "Login form submitted successfully!";
+    message.style.color = "green";
+
+    loginForm.reset();
+  });
+}
